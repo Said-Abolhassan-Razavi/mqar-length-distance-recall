@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and cite Zoology, which it builds on."
+title: "Recall at Unseen Distances in Efficient Language Models: Reproduction and Extension of Zoology"
+abstract: >-
+  An independent reproduction and extension of Zoology on the multi-query associative recall
+  (MQAR) task. It tests whether models trained at length 64 recall at unseen distances, shows that
+  BaseConv's learned long filter can be extended past its training range without retraining, and
+  identifies Hyena's decay window as the reason its filter does not extend.
+type: software
+authors:
+  - given-names: Said-Abolhassan
+    family-names: Razavi
+    email: said-abolhassan.razavi@universite-paris-saclay.fr
+repository-code: "https://github.com/Said-Abolhassan-Razavi/mqar-length-distance-recall"
+license: Apache-2.0
+date-released: "2026-11-29"
+keywords:
+  - associative recall
+  - MQAR
+  - efficient language models
+  - long convolutions
+  - length generalization
+references:
+  - type: article
+    title: "Zoology: Measuring and Improving Recall in Efficient Language Models"
+    authors:
+      - family-names: Arora
+        given-names: Simran
+      - family-names: Eyuboglu
+        given-names: Sabri
+      - family-names: Timalsina
+        given-names: Aman
+      - family-names: Johnson
+        given-names: Isys
+      - family-names: Poli
+        given-names: Michael
+      - family-names: Zou
+        given-names: James
+      - family-names: Rudra
+        given-names: Atri
+      - family-names: Ré
+        given-names: Christopher
+    journal: "arXiv preprint arXiv:2312.04927"
+    year: 2023
+    url: "https://arxiv.org/abs/2312.04927"
